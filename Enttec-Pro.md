@@ -1,0 +1,1 @@
+The Enttec Pro and Enttec Pro Mk2 can be used using the `PLDeviceEnttecPro` class
