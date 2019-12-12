@@ -1,0 +1,1 @@
+`PLDevices` is a class which can be used to see what devices are supported by the version of the library and which devices are currently connected
