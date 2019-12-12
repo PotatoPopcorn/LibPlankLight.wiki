@@ -5,3 +5,5 @@ It can be initialized using:
 Default port for Artnet is: 6454
 
 There is currently nothing implemented using sendMsg.
+
+Artnet has the identifier `artnet` in `PLDevices`
